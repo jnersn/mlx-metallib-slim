@@ -274,6 +274,10 @@ MLX_SWIFT_CHECKOUT=build/sources/checkouts/mlx-swift python3 -m unittest discove
 The tests need no GPU, no network and no Xcode; the reduction is tested with a
 stand-in compiler.
 
+## Contributing
+
+Maintained for the needs of the app that uses it, with no promised roadmap, support window or response time. Contributions are welcome: open an issue before starting anything beyond a small fix. A change to what the reduction computes (the filter, the replayed commands, the source edits) changes the bytes of every reduced library built with it: say so in the pull request and in `CHANGELOG.md`. Contributions are licensed under this repository's MIT License.
+
 ## License
 
 MIT
